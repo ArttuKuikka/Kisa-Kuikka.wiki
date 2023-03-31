@@ -1,0 +1,1 @@
+Tervetuloa Kipa-plus wikii mistä löydät ohjeita Kipa-plussan käyttöön
